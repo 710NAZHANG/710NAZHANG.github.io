@@ -52,6 +52,8 @@ sub { font-size: .65em; }
 .hero-intro { max-width: 540px; font-size: 1rem; line-height: 1.85; color: var(--muted); margin-bottom: 30px; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero-actions .button { font-size: 1.375rem; min-height: 56px; padding: 13px 26px; }
+.hero-social { margin: 0 0 22px; }
+.hero-social .text-link { display: inline-block; font-size: 1.375rem; font-weight: 500; }
 .button { border: 1px solid var(--accent); border-radius: 3px; display: inline-flex; justify-content: center; align-items: center; min-height: 46px; padding: 11px 22px; font-size: .875rem; line-height: 1.5; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
 .button-primary { background: var(--accent); color: white; }
 .button-primary:hover { background: var(--accent-dark); }
